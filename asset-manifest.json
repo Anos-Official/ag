@@ -1,0 +1,112 @@
+{
+  "intro-mountains.png": {
+    "url": "https://www.figma.com/api/mcp/asset/0649ac3a-b1de-41cc-ac8e-d3021ab65520.png",
+    "node": "2:15",
+    "kind": "Figma asset"
+  },
+  "intro-right.png": {
+    "url": "https://www.figma.com/api/mcp/asset/b427896a-e62c-4507-9771-05c1eb5cc4a8.png",
+    "node": "2:16",
+    "kind": "Figma asset"
+  },
+  "intro-mask.svg": {
+    "url": "https://www.figma.com/api/mcp/asset/ad7d775a-f0d8-4508-b2a4-7c7da80f3696.svg",
+    "node": "2:13",
+    "kind": "Figma asset"
+  },
+  "location.png": {
+    "url": "https://www.figma.com/api/mcp/asset/83aa952c-2ca4-419b-afb4-67ced6f839a3.png",
+    "node": "11:22",
+    "kind": "Figma asset"
+  },
+  "location-mask.svg": {
+    "url": "https://www.figma.com/api/mcp/asset/2b7f89b9-de85-4294-b356-adebb36d95e3.svg",
+    "node": "11:22",
+    "kind": "Figma asset"
+  },
+  "map-overview.png": {
+    "url": "https://www.figma.com/api/mcp/asset/468b795b-864c-4cda-bfd1-10f9b1ad6542.png",
+    "node": "46:3",
+    "kind": "Figma asset"
+  },
+  "map-kabul.png": {
+    "url": "https://www.figma.com/api/mcp/asset/aa3b4cb5-9e74-4a3e-91a9-1872dac2571e.png",
+    "node": "46:4",
+    "kind": "Figma asset"
+  },
+  "highlands.png": {
+    "url": "https://www.figma.com/api/mcp/asset/e14d3550-9ea7-4120-9fbb-8b2f16224bf3.png",
+    "node": "18:3382",
+    "kind": "Figma asset"
+  },
+  "plains.png": {
+    "url": "https://www.figma.com/api/mcp/asset/484a8247-0bfb-427a-85d1-1c94493673de.png",
+    "node": "26:8",
+    "kind": "Figma asset"
+  },
+  "desert.png": {
+    "url": "https://www.figma.com/api/mcp/asset/8c4e221d-78ad-42ca-acac-2aa0228aef07.png",
+    "node": "26:33",
+    "kind": "Figma asset"
+  },
+  "winter.png": {
+    "url": "https://www.figma.com/api/mcp/asset/e39387a5-8ca0-4d81-8f73-3a72ec00242e.png",
+    "node": "40:2",
+    "kind": "Figma asset"
+  },
+  "summer.png": {
+    "url": "https://www.figma.com/api/mcp/asset/cc75f66f-bac2-4bb0-a7c9-253faaeeb7a4.png",
+    "node": "40:3",
+    "kind": "Figma asset"
+  },
+  "helmand.png": {
+    "url": "https://www.figma.com/api/mcp/asset/df660061-47ef-4bb1-9a59-c1b611ddce67.png",
+    "node": "40:4",
+    "kind": "Figma asset"
+  },
+  "amu-darya.png": {
+    "url": "https://www.figma.com/api/mcp/asset/6447a069-cefd-4613-b9bf-683d034a072c.png",
+    "node": "40:5",
+    "kind": "Figma asset"
+  },
+  "kabul-river.png": {
+    "url": "https://www.figma.com/api/mcp/asset/ebe39bde-31d6-4939-8232-f6cb0ff4b9f7.png",
+    "node": "40:6",
+    "kind": "Figma asset"
+  },
+  "harirud.png": {
+    "url": "https://www.figma.com/api/mcp/asset/96df70d7-c729-4edf-821c-935e2e0689cb.png",
+    "node": "40:7",
+    "kind": "Figma asset"
+  },
+  "helmand-panorama.png": {
+    "url": "https://www.figma.com/api/mcp/asset/3cc43434-726d-4a5b-a265-f094148f6a60.png",
+    "node": "40:8",
+    "kind": "Figma asset"
+  },
+  "salang-pass.png": {
+    "url": "https://www.figma.com/api/mcp/asset/159eec00-fcd1-401e-b8f4-518efec4b4d5.png",
+    "node": "31:21",
+    "kind": "Figma asset"
+  },
+  "MonomaniacOne-Regular.ttf": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/monomaniacone/MonomaniacOne-Regular.ttf",
+    "kind": "font",
+    "optional": true
+  },
+  "Inter.ttf": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/Inter%5Bopsz%2Cwght%5D.ttf",
+    "kind": "font",
+    "optional": true
+  },
+  "monomaniacone-OFL.txt": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/monomaniacone/OFL.txt",
+    "kind": "license",
+    "optional": true
+  },
+  "inter-OFL.txt": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt",
+    "kind": "license",
+    "optional": true
+  }
+}
